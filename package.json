@@ -1,0 +1,17 @@
+{
+  "name": "ai-agent-tool-router",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "ai-agent-tool-router": "src/router.mjs"
+  },
+  "scripts": {
+    "demo": "node src/router.mjs examples/tool-calls.json",
+    "demo:dry": "node src/router.mjs examples/tool-calls.json --dry-run",
+    "test": "node test/router.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

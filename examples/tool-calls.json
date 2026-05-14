@@ -1,0 +1,31 @@
+[
+  {
+    "id": "call-1",
+    "tool": "math.add",
+    "arguments": {
+      "a": 40,
+      "b": 2
+    }
+  },
+  {
+    "id": "call-2",
+    "tool": "text.slugify",
+    "arguments": {
+      "value": "AI Agent Tool Router"
+    }
+  },
+  {
+    "id": "call-3",
+    "tool": "risk.classify_change",
+    "arguments": {
+      "summary": "Adds shell execution to deployment script and changes auth middleware"
+    }
+  },
+  {
+    "id": "call-4",
+    "tool": "shell.exec",
+    "arguments": {
+      "cmd": "rm -rf /"
+    }
+  }
+]
